@@ -12,7 +12,7 @@ Here are a few screenshots of the messenger:
 ![](https://i.postimg.cc/Fsrdk2GR/podchat-support-solidweb.png)
 
 
-When you are using our messenger for the first time please make sure to check all 4 access-mode permissions when you login for the first time as you can see below:
+When you are using our messenger for the first time please make sure to check all 4 access-mode permissions when you login for the first time. See below:
 
 ![](https://i.postimg.cc/7Zb5m0Fr/podchatloginaccessmodes.png)
 
