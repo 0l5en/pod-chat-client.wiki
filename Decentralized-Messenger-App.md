@@ -1,6 +1,6 @@
 Welcome to the pod-chat-client wiki!
 
-**[pod-chat](https://pod-chat.com)** is a decentralized messenger app for solid pods. It is still pretty basic but we are constantly working on new features.
+**[pod-chat](https://pod-chat.com)** is a decentralized messenger app for solid pods. It is still pretty basic but we are constantly working on new features and security updates.
 
 Here is a screenshot of the messenger:
 
