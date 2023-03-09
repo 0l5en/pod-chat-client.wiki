@@ -1,18 +1,19 @@
 Welcome to the pod-chat-client wiki!
 
-**[pod-chat](https://pod-chat.com)** is a decentralized messenger app for solid pods.
+**[pod-chat](https://pod-chat.com)** is a decentralized messenger app for solid pods. It is still pretty basic but we are constantly working on new features.
 
-Here are a few screenshots of the messenger:
+Here is a screenshot of the messenger:
 
 
 ![](https://i.postimg.cc/Hx1jYKVT/podchatfirstloginfinal.png)
-
-![](https://i.postimg.cc/Kz7jRNMB/podchatfirstloginscreen02.png)
-
-![](https://i.postimg.cc/Fsrdk2GR/podchat-support-solidweb.png)
 
 
 When you are using our messenger for the first time please make sure to check all 4 access-mode permissions when you login for the first time. See below:
 
 ![](https://i.postimg.cc/7Zb5m0Fr/podchatloginaccessmodes.png)
+
+
+To start chatting with your friends from other networks you can use our "Personal Invitation-Link" which will automatically links your and the invitee´s account for immediate chatting.
+
+![](https://i.postimg.cc/qq3dkSkp/personal-invitation-link.png)
 
