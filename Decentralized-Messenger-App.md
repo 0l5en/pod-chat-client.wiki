@@ -13,7 +13,7 @@ When you are using our messenger for the first time please make sure to check al
 ![](https://i.postimg.cc/7Zb5m0Fr/podchatloginaccessmodes.png)
 
 
-To start chatting with your friends from other networks you can use our "Personal Invitation-Link" which will automatically links your and the invitee´s account for immediate chatting.
+To start chatting with your friends from other networks you can use our "Personal Invitation-Link" which when used will automatically link your account and the invitee´s account for immediate chatting.
 
 ![](https://i.postimg.cc/qq3dkSkp/personal-invitation-link.png)
 
